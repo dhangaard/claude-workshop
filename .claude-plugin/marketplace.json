@@ -1,0 +1,16 @@
+{
+  "name": "claude-workshop",
+  "owner": {
+    "name": "dhangaard"
+  },
+  "metadata": {
+    "description": "My personal Claude skills, agents and plugins."
+  },
+  "plugins": [
+    {
+      "name": "dnd-one-shot",
+      "source": "./src/skills/dnd-one-shot",
+      "description": "Generates a D&D one-shot adventure as a markdown file, following Ginny Di's one-hour one-shot method."
+    }
+  ]
+}
